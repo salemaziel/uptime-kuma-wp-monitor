@@ -1,0 +1,5 @@
+.env
+clients/
+urls.csv
+.venv/
+__pycache__/
